@@ -11,7 +11,7 @@ Logic Gate that holds a boolean value (switch). This value determines what signa
 ***
 
 ## Variables
-`var switch : bool` Primary boolean used to determine what signal should be sent
+`bool switch` Primary boolean used to determine what signal should be sent
 ***
 
 ## Signals and Functions
