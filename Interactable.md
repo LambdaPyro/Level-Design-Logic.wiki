@@ -3,7 +3,12 @@ Simple Input trigger for Level Design Logic. Intended for players to "interact" 
 ***
 ## Tutorial
 1. Add an "Interactable" to the scene
-2. .
+2. In the inspector, click the 'Add Collider' button. This will create a new CollisionShape3D as a child of your Interactable. **Do not change the CollisionShape3D's shape to anything outside of BoxShape3D. The gizmo only recognizes that shape and will display incorrectly with other shapes.**
+3. In the inspector, adjust the Interactable as needed. 
+> If you want it to run once, make sure to check mark Run Once.
+> If you want only want a specific object to communicate with the Interactable, enter a secret code in the inspector. This ensure that only objects that provide the correct string to the interactable can start the logic.
+4. Connect another objects signal to the interact() function
+5. Connect the interacted signal to another object.
 ***
 ## Variables
 `bool run_once` Determines if the output should only run in order once
