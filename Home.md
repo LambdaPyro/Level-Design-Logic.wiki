@@ -10,5 +10,5 @@
 > * ![alt](https://github.com/LambdaPyro/Level-Design-Logic/blob/dev/images/Random.svg) [Randomizer](https://github.com/LambdaPyro/Level-Design-Logic/wiki/Randomizer)
 > * ![alt](https://github.com/LambdaPyro/Level-Design-Logic/blob/dev/images/Trigger.svg) [Trigger](https://github.com/LambdaPyro/Level-Design-Logic/wiki/Trigger)
 3. Other
-> * Connections Gizmo
-4. FAQ
+> * Connections Gizmo (wip)
+4. FAQ (wip)
