@@ -2,7 +2,8 @@
 Simple Input trigger for Level Design Logic. Intended for players to "interact" with scripted sequences
 ***
 ## Tutorial
-1. 
+1. Add an "Interactable" to the scene
+2. .
 ***
 ## Variables
 `bool run_once` Determines if the output should only run in order once
