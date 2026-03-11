@@ -1,0 +1,15 @@
+# Welcome to the Level-Design-Logic wiki!
+***
+## Contents
+1. About & Install
+2. Design Concept
+3. Features and Tutorials
+> * ![alt](https://github.com/LambdaPyro/Level-Design-Logic/blob/dev/images/BooleanSwitch.svg) BooleanSwitch
+> * ![alt](https://github.com/LambdaPyro/Level-Design-Logic/blob/dev/images/Counter.svg) Counter
+> * ![alt](https://github.com/LambdaPyro/Level-Design-Logic/blob/dev/images/Random.svg) Randomizer
+> * ![alt](https://github.com/LambdaPyro/Level-Design-Logic/blob/dev/images/InputOutput.svg) InputOutput
+> * ![alt](url) Interactable
+> * ![alt](https://github.com/LambdaPyro/Level-Design-Logic/blob/dev/images/Trigger.svg) Trigger Volume
+4. Other
+> * Connections Gizmo
+5. FAQ
