@@ -3,9 +3,12 @@ Can add or subtract to an internal integer, and send that integer to other nodes
 ***
 ## Tutorial
 1. Add a "Counter" to the scene
-2. Set your desired settings for all of the variables in the inspector.
-3. Connect a signal from another node to the Counter. Choose any of the public methods.
-4. Connect an emitting signal from the Counter type to another node.
+2. Go to the inspector and set the initial value for Count. This is the number the counter will be checking.
+3. Adjust the step variable to determine the increment of how much should be added or subtracted from the count.
+4. Set your desired maximum and minimum numbers. This will determine an acceptable range of numbers the "Count" can go be in before triggering its Out of Range logic.
+5. Select one of the four options in the Out of Range drop down. This determines what should happen if count is outside of the minimum and maximum range.
+6. Connect a signal from another node to any of the public functions found in the Counter.
+7. Connect a desired signal from the Counter type to another node.
 ***
 
 ## Variables
