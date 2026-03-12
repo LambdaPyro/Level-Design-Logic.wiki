@@ -1,7 +1,7 @@
 # Welcome to the Level-Design-Logic wiki!
 ***
 ## Contents
-1. About & Install
+1. [About & Install](https://github.com/LambdaPyro/Level-Design-Logic/wiki/About-&-Install)
 2. Features and Tutorials
 > * ![alt](https://github.com/LambdaPyro/Level-Design-Logic/blob/dev/addons/Level-Design-Logic/images/BooleanSwitch.svg) [BooleanSwitch](https://github.com/LambdaPyro/Level-Design-Logic/wiki/BooleanSwitch)
 > * ![alt](https://github.com/LambdaPyro/Level-Design-Logic/blob/dev/addons/Level-Design-Logic/images/Counter.svg) [Counter](https://github.com/LambdaPyro/Level-Design-Logic/wiki/Counter)
