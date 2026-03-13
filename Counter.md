@@ -2,6 +2,7 @@
 Can add or subtract to an internal integer, and send that integer to other nodes. Has a minimum and maximum value for unique cases.
 ***
 ## Tutorial
+![alt](https://github.com/LambdaPyro/Level-Design-Logic/blob/Asset-Library-Icon/counter_example.png)
 1. Add a "Counter" to the scene
 2. Go to the inspector and set the initial value for Count. This is the number the counter will be checking.
 3. Adjust the step variable to determine the increment of how much should be added or subtracted from the count.
