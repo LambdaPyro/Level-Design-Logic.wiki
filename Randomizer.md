@@ -2,6 +2,7 @@
 Creates a random integer between a minimum and maximum value.
 ***
 ## Tutorial
+![alt](https://github.com/LambdaPyro/Level-Design-Logic/blob/Asset-Library-Icon/random_example.png)
 1. Add a "Randomizer" to the scene
 2. Go to the inspector and set your desired maximum and minimum numbers. This will determine the range of numbers the randomizer can generate.
 3. Connect a signal from another node to the get_random_number() function.
