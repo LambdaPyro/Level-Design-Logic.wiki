@@ -2,6 +2,7 @@
 Simple Input trigger for Level Design Logic. Intended for players to "interact" with scripted sequences
 ***
 ## Tutorial
+![alt](https://github.com/LambdaPyro/Level-Design-Logic/blob/Asset-Library-Icon/interact_example.png)
 1. Add an "Interactable" to the scene
 2. In the inspector, click the 'Add Collider' button. This will create a new CollisionShape3D as a child of your Interactable. **Do not change the CollisionShape3D's shape to anything outside of BoxShape3D. The gizmo only recognizes that shape and will display incorrectly with other shapes.**
 3. In the inspector, adjust the Interactable as needed. 
