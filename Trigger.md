@@ -2,6 +2,7 @@
 Area3D with better visualization, options to enable and disable types, and check if any node entering has the same name as a given string
 ***
 ## Tutorial
+![alt](https://github.com/LambdaPyro/Level-Design-Logic/blob/Asset-Library-Icon/trigger_example.png)
 1. Add a "Trigger" to the scene
 2. In the inspector, click the 'Add Collider' button. This will create a new CollisionShape3D as a child of your Trigger. Adjust the size via the CollisionShape3D's handles. **Do not change the CollisionShape3D's shape to anything outside of BoxShape3D. The gizmo only recognizes that shape and will display incorrectly with other shapes.**
 3. In the inspector, adjust the Trigger as needed. 
