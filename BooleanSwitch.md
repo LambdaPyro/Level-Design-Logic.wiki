@@ -2,6 +2,7 @@
 Logic Gate that holds a boolean value (switch). This value determines what signal will be sent.
 ***
 ## Tutorial
+![alt](https://github.com/LambdaPyro/Level-Design-Logic/blob/Asset-Library-Icon/bs_example.png)
 1. Add a "BooleanSwitch" to the scene
 2. Determine if "switch" should start true or false and set it accordingly in the inspector.
 3. Connect a signal from another node to the BooleanSwitch. 
